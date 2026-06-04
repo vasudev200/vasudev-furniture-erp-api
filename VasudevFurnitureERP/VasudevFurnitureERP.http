@@ -1,0 +1,6 @@
+@VasudevFurnitureERP_HostAddress = http://localhost:5187
+
+GET {{VasudevFurnitureERP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

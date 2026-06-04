@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="VasudevFurnitureERP.Application/VasudevFurnitureERP.Application.csproj" />
+  <Project Path="VasudevFurnitureERP.Domain/VasudevFurnitureERP.Domain.csproj" />
+  <Project Path="VasudevFurnitureERP.Infrastructure/VasudevFurnitureERP.Infrastructure.csproj" />
+  <Project Path="VasudevFurnitureERP.Shared/VasudevFurnitureERP.Shared.csproj" />
+  <Project Path="VasudevFurnitureERP/VasudevFurnitureERP.csproj" />
+</Solution>
